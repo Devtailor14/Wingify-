@@ -1,0 +1,11 @@
+crewai[google-genai]==0.130.0
+crewai-tools==0.47.1
+fastapi==0.110.3
+uvicorn
+python-dotenv
+pypdf
+langchain-community
+google-generativeai
+sqlalchemy
+celery[redis]
+redis
